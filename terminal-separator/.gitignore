@@ -1,0 +1,8 @@
+dist/
+logs/
+terminal_separator.cfg
+.terminal-separator.lock
+*.exe
+*.test
+vendor/
+.env

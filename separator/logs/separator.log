@@ -1,0 +1,1323 @@
+[2026-06-08 17:07:35.678] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:07:35.688] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:07:35.691] [INFO] [main] [] - Completed initialization in 3 ms
+[2026-06-08 17:07:38.317] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:07:39.785] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:07:39.821] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:07:39.901] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:07:41.286] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:07:41.373] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:07:41.435] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:07:45.044] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:07:45.092] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:07:47.176] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:07:47.306] [INFO] [main] [] - Finished Spring Data repository scanning in 110 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:07:48.986] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:07:49.186] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:07:49.268] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:07:49.563] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:07:49.629] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:07:50.285] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:07:50.289] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:07:50.370] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:07:50.431] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:07:52.802] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:07:52.933] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:07:54.410] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:07:56.786] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:07:58.789] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:07:59.123] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:08:02.664] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:08:02.676] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:08:02.680] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:09:29.541] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:09:29.542] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:09:29.545] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:09:32.085] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:09:33.615] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:09:33.670] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:09:33.772] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:09:35.220] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:09:35.318] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:09:35.387] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:09:38.721] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:09:38.763] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:09:40.658] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:09:40.761] [INFO] [main] [] - Finished Spring Data repository scanning in 86 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:09:42.084] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:09:42.255] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:09:42.339] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:09:42.607] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:09:42.672] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:09:43.325] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:09:43.334] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:09:43.410] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:09:43.485] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:09:46.058] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:09:46.223] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:09:47.418] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:09:50.075] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:09:51.576] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:09:51.875] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:09:55.428] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:09:55.440] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:09:55.444] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:10:28.910] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:10:28.911] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:10:28.914] [INFO] [main] [] - Completed initialization in 3 ms
+[2026-06-08 17:10:31.294] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:10:32.658] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:10:32.702] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:10:32.767] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:10:33.864] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:10:34.027] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:10:34.083] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:10:38.211] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:10:38.291] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:10:40.984] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:10:41.112] [INFO] [main] [] - Finished Spring Data repository scanning in 109 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:10:42.544] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:10:42.702] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:10:42.776] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:10:43.065] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:10:43.132] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:10:44.180] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:10:44.190] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:10:44.340] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:10:44.425] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:10:46.624] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:10:46.803] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:10:47.941] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:10:51.375] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:10:52.941] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:10:53.171] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:10:56.827] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:10:56.835] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:10:56.837] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:11:33.052] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:11:33.053] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:11:33.056] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:11:36.321] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:11:37.920] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:11:37.955] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:11:38.052] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:11:39.408] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:11:39.513] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:11:39.566] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:11:42.388] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:11:42.424] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:11:45.109] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:11:45.242] [INFO] [main] [] - Finished Spring Data repository scanning in 109 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:11:46.615] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:11:46.820] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:11:46.930] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:11:47.227] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:11:47.290] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:11:47.828] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:11:47.831] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:11:47.893] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:11:47.951] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:11:50.454] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:11:50.572] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:11:51.655] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:11:54.355] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:11:56.135] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:11:56.393] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:12:00.104] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:12:00.115] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:12:00.118] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:14:46.628] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:14:46.629] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:14:46.631] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:14:50.532] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:14:52.378] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:14:52.410] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:14:52.479] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:14:53.862] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:14:54.180] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:14:54.276] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:14:59.370] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:14:59.419] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:15:02.833] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:15:03.027] [INFO] [main] [] - Finished Spring Data repository scanning in 158 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:15:05.723] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:15:05.952] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:15:06.087] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:15:06.627] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:15:06.852] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:15:08.116] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:15:08.123] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:15:08.242] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:15:08.322] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:15:12.038] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:15:12.283] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:15:13.884] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:15:17.155] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:15:19.285] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:15:19.792] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:15:24.841] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:15:24.859] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:15:24.863] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:16:01.600] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:16:01.600] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:16:01.603] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:16:05.752] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:16:07.458] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:16:07.499] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:16:07.574] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:16:08.780] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:16:08.902] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:16:08.948] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:16:13.142] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:16:13.184] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:16:16.053] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:16:16.230] [INFO] [main] [] - Finished Spring Data repository scanning in 155 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:16:17.911] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:16:18.115] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:16:18.250] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:16:18.797] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:16:18.912] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:16:20.011] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:16:20.018] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:16:20.121] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:16:20.195] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:16:23.453] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:16:23.700] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:16:25.702] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:16:28.542] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:16:30.618] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:16:31.006] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:16:36.735] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:16:36.749] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:16:36.754] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:18:21.524] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:18:21.526] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:18:21.530] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:18:25.734] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:18:29.090] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:18:29.168] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:18:29.237] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:19:34.149] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:19:34.151] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:19:34.152] [INFO] [main] [] - Completed initialization in 1 ms
+[2026-06-08 17:19:38.316] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:19:39.626] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:19:39.662] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:19:39.730] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:19:40.891] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:19:40.970] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:19:41.013] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:19:44.683] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:19:44.782] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:19:47.002] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:19:47.211] [INFO] [main] [] - Finished Spring Data repository scanning in 173 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:19:48.891] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:19:49.095] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:19:49.219] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:19:49.720] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:19:49.846] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:19:50.765] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:19:50.772] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:19:50.868] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:19:50.954] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:19:53.781] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:19:54.019] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:19:55.848] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:19:58.620] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:20:00.319] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:20:00.732] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:20:05.294] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:20:05.306] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:20:05.312] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:20:36.228] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:20:36.229] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:20:36.231] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:20:38.533] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:20:39.821] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:20:39.853] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:20:39.914] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:20:40.724] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:20:40.784] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:20:40.819] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:20:43.730] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:20:43.772] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:20:46.107] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:20:46.251] [INFO] [main] [] - Finished Spring Data repository scanning in 120 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:20:47.626] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:20:47.795] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:20:47.876] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:20:48.173] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:20:48.240] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:20:48.825] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:20:48.830] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:20:48.889] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:20:48.946] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:20:50.908] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:20:51.014] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:20:51.974] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:20:53.862] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:20:55.805] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:20:56.058] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:20:59.016] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:20:59.024] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:20:59.028] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:22:52.366] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:22:52.367] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:22:52.369] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:22:54.473] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:22:56.094] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:22:56.124] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:22:56.183] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:22:57.203] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:22:57.291] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:22:57.338] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:23:00.087] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:23:00.134] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:23:02.142] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:23:02.274] [INFO] [main] [] - Finished Spring Data repository scanning in 107 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:23:03.557] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:23:03.715] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:23:03.805] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:23:04.079] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:23:04.142] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:23:05.030] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:23:05.037] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:23:05.134] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:23:05.237] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:23:07.060] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:23:07.217] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:23:08.208] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:23:10.294] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:23:11.650] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:23:11.949] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:23:15.215] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:23:15.224] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:23:15.227] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:24:12.979] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:24:12.980] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:24:12.982] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:24:15.570] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:24:16.719] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:24:16.747] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:24:16.805] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:24:17.765] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:24:17.826] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:24:17.858] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:24:20.133] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:24:20.166] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:24:21.814] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:24:21.935] [INFO] [main] [] - Finished Spring Data repository scanning in 98 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:24:23.029] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:24:23.154] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:24:23.221] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:24:23.455] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:24:23.523] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:24:24.087] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:24:24.090] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:24:24.142] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:24:24.186] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:24:26.451] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:24:26.580] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:24:27.515] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:24:29.528] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:24:31.297] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:24:31.613] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:24:35.271] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:24:35.289] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:24:35.294] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:35:46.564] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:35:46.565] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:35:46.568] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:35:50.475] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:35:52.164] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:35:52.199] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:35:52.281] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:35:53.549] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:35:53.657] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:35:53.715] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:35:57.672] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:35:57.728] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:36:00.094] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:36:00.287] [INFO] [main] [] - Finished Spring Data repository scanning in 156 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:36:02.271] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:36:02.561] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:36:02.709] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:36:03.333] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:36:03.459] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:36:04.753] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:36:04.762] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:36:04.911] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:36:05.029] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:36:08.856] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:36:09.098] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:36:11.517] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:36:15.968] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:36:18.816] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:36:19.282] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:36:25.415] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:36:25.438] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:36:25.445] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:37:47.891] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:37:47.893] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:37:47.896] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 17:37:51.537] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:37:53.201] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:37:53.231] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:37:53.300] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:37:54.405] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:37:54.521] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:37:54.571] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:37:58.736] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:37:58.767] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:38:01.008] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:38:01.346] [INFO] [main] [] - Finished Spring Data repository scanning in 307 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:38:03.361] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:38:03.622] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:38:03.748] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:38:04.218] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:38:04.347] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:38:05.559] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:38:05.569] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:38:05.696] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:38:05.815] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:38:09.109] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:38:09.306] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:38:10.624] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:38:13.890] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:38:16.553] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:38:16.995] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:38:22.053] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:38:22.064] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:38:22.067] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:39:36.590] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:39:36.591] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:39:36.595] [INFO] [main] [] - Completed initialization in 4 ms
+[2026-06-08 17:39:39.944] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:39:41.456] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:39:41.500] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:39:41.569] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:39:42.816] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:39:42.927] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:39:42.990] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:39:47.059] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:39:47.103] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:39:49.371] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:39:49.543] [INFO] [main] [] - Finished Spring Data repository scanning in 144 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:39:51.149] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:39:51.357] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:39:51.502] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:39:52.054] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:39:52.178] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:39:53.103] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:39:53.108] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:39:53.197] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:39:53.269] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:39:56.031] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:39:56.261] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:39:57.813] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:40:00.561] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:40:02.465] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:40:02.858] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:40:07.952] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:40:07.962] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:40:07.965] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 17:59:08.847] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 17:59:08.849] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 17:59:08.852] [INFO] [main] [] - Completed initialization in 3 ms
+[2026-06-08 17:59:12.407] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 17:59:14.130] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 17:59:14.166] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 17:59:14.241] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 17:59:15.582] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:59:15.682] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 17:59:15.729] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 17:59:19.816] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 17:59:19.862] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 17:59:22.555] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 17:59:22.718] [INFO] [main] [] - Finished Spring Data repository scanning in 135 ms. Found 5 JPA repository interfaces.
+[2026-06-08 17:59:24.494] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 17:59:24.723] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 17:59:24.849] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 17:59:25.312] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 17:59:25.447] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 17:59:26.569] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 17:59:26.577] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 17:59:26.727] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 17:59:26.876] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 17:59:30.257] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 17:59:30.484] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:59:32.009] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 17:59:35.079] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 17:59:37.108] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 17:59:37.528] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 17:59:42.581] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 17:59:42.593] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 17:59:42.597] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:01:13.931] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:01:13.932] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:01:13.934] [INFO] [main] [] - Completed initialization in 1 ms
+[2026-06-08 18:01:16.165] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:01:17.779] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:01:17.813] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:01:17.897] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:01:19.235] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:01:19.378] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:01:19.442] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:01:23.027] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:01:23.065] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:01:25.210] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:01:25.423] [INFO] [main] [] - Finished Spring Data repository scanning in 179 ms. Found 5 JPA repository interfaces.
+[2026-06-08 18:01:28.213] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:01:28.586] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:01:28.733] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:01:29.588] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:01:29.819] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:01:31.041] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:01:31.047] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:01:31.176] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:01:31.273] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:01:34.772] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:01:34.984] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:01:36.290] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 18:01:39.276] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 18:01:40.742] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 18:01:40.948] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 18:01:45.143] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:01:45.152] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:01:45.155] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:03:05.787] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:03:05.788] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:03:05.790] [INFO] [main] [] - Completed initialization in 1 ms
+[2026-06-08 18:03:08.630] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:03:09.946] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:03:09.975] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:03:10.036] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:03:11.199] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:03:11.302] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:03:11.370] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:03:15.010] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:03:15.050] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:03:17.095] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:03:17.234] [INFO] [main] [] - Finished Spring Data repository scanning in 114 ms. Found 5 JPA repository interfaces.
+[2026-06-08 18:03:18.662] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:03:18.912] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:03:19.043] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:03:19.450] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:03:19.539] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:03:20.390] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:03:20.395] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:03:20.499] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:03:20.585] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:03:23.357] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:03:23.548] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:03:24.730] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 18:03:27.183] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 18:03:28.878] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 18:03:29.203] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 18:03:33.926] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:03:33.944] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:03:33.951] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:14:53.930] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:14:53.931] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:14:53.933] [INFO] [main] [] - Completed initialization in 1 ms
+[2026-06-08 18:14:56.852] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:14:57.940] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:14:57.973] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:14:58.038] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:14:59.347] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:14:59.444] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:14:59.504] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:15:03.968] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:15:04.003] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:15:06.527] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:15:06.651] [INFO] [main] [] - Finished Spring Data repository scanning in 101 ms. Found 5 JPA repository interfaces.
+[2026-06-08 18:15:08.271] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:15:08.510] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:15:08.621] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:15:08.952] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:15:09.029] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:15:09.723] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:15:09.730] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:15:09.803] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:15:09.863] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:15:13.119] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:15:13.339] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:15:14.709] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 18:15:17.739] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 18:15:19.524] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 18:15:19.815] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 18:15:24.537] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:15:24.552] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:15:24.555] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:18:24.525] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:18:24.526] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:18:24.529] [INFO] [main] [] - Completed initialization in 3 ms
+[2026-06-08 18:18:27.512] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:18:29.146] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:18:29.178] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:18:29.240] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:18:30.424] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:18:30.562] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:18:30.633] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:18:34.433] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:18:34.502] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:18:37.665] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:18:37.735] [INFO] [main] [] - Finished Spring Data repository scanning in 34 ms. Found 0 JPA repository interfaces.
+[2026-06-08 18:18:39.343] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:18:39.556] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:18:39.687] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:18:40.085] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:18:40.198] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:18:41.278] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:18:41.285] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:18:41.371] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:18:41.442] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:18:42.790] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:18:42.809] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:18:42.857] [WARN] [main] [] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'nfseInferenceConfigController' defined in file [C:\sk-java\AS\xml-testes\SCRIPTS_POC\xml-separator\separator\target\classes\com\bmad\separator\controller\NfseInferenceConfigController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'nfseInferenceConfigService' defined in file [C:\sk-java\AS\xml-testes\SCRIPTS_POC\xml-separator\separator\target\classes\com\bmad\separator\domain\service\NfseInferenceConfigService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+[2026-06-08 18:18:42.859] [INFO] [main] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:18:42.862] [INFO] [main] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:18:42.871] [INFO] [main] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:18:42.953] [INFO] [main] [] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[2026-06-08 18:18:43.113] [ERROR] [main] [] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.bmad.separator.domain.service.NfseInferenceConfigService required a bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' in your configuration.
+
+[2026-06-08 18:18:43.129] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@dfe1807]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:180)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'nfseInferenceConfigController' defined in file [C:\sk-java\AS\xml-testes\SCRIPTS_POC\xml-separator\separator\target\classes\com\bmad\separator\controller\NfseInferenceConfigController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'nfseInferenceConfigService' defined in file [C:\sk-java\AS\xml-testes\SCRIPTS_POC\xml-separator\separator\target\classes\com\bmad\separator\domain\service\NfseInferenceConfigService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1461)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:553)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	... 75 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'nfseInferenceConfigService' defined in file [C:\sk-java\AS\xml-testes\SCRIPTS_POC\xml-separator\separator\target\classes\com\bmad\separator\domain\service\NfseInferenceConfigService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:346)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1664)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1552)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 101 common frames omitted
+Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.bmad.separator.domain.repository.NfseInferenceConfigRepository' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.raiseNoMatchingBeanFound(DefaultListableBeanFactory.java:2177)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1627)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1552)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 115 common frames omitted
+[2026-06-08 18:18:43.161] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@1875326b]
+java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceeded: skipping repeated attempt to load context for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:145)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[2026-06-08 18:18:43.171] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@640c71bc]
+java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceeded: skipping repeated attempt to load context for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:145)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[2026-06-08 18:18:43.176] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@4e35920b]
+java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceeded: skipping repeated attempt to load context for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:145)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[2026-06-08 18:18:43.180] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@602673d9]
+java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceeded: skipping repeated attempt to load context for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:145)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[2026-06-08 18:18:43.190] [WARN] [main] [] - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.bmad.separator.NfseInferenceIntegrationTest@6d63ddaf]
+java.lang.IllegalStateException: ApplicationContext failure threshold (1) exceeded: skipping repeated attempt to load context for [WebMergedContextConfiguration@38f8b4e6 testClass = com.bmad.separator.NfseInferenceIntegrationTest, locations = [], classes = [com.bmad.separator.SeparatorApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["spring.autoconfigure.exclude=io.awspring.cloud.autoconfigure.sqs.SqsAutoConfiguration", "org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@702f99a5, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@2ee16a4e, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@eb8eebbc, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@e1a9669, org.springframework.boot.test.web.reactor.netty.DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory$DisableReactorResourceFactoryGlobalResourcesContextCustomizerCustomizer@1925be93, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@4d94b0af, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@d9ef223, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@60e6c4f8], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:145)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:160)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$12(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$7(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$6(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$1(TestMethodTestDescriptor.java:105)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:104)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:68)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:128)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+[2026-06-08 18:19:45.262] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:19:45.264] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:19:45.266] [INFO] [main] [] - Completed initialization in 2 ms
+[2026-06-08 18:19:47.932] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:19:49.596] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:19:49.621] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:19:49.691] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:19:50.846] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:19:50.950] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:19:51.025] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:19:55.459] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:19:55.503] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:19:58.069] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:19:58.211] [INFO] [main] [] - Finished Spring Data repository scanning in 115 ms. Found 5 JPA repository interfaces.
+[2026-06-08 18:20:00.150] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:20:00.312] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:20:00.395] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:20:00.791] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:20:00.887] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:20:01.878] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:20:01.887] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:20:01.960] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:20:02.025] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:20:04.821] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:20:04.949] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:20:06.527] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 18:20:09.374] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 18:20:11.134] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 18:20:11.539] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 18:20:16.492] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:20:16.513] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:20:16.558] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.
+[2026-06-08 18:21:24.441] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-06-08 18:21:24.443] [INFO] [main] [] - Initializing Servlet ''
+[2026-06-08 18:21:24.452] [INFO] [main] [] - Completed initialization in 9 ms
+[2026-06-08 18:21:27.745] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-06-08 18:21:29.288] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-06-08 18:21:29.316] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-06-08 18:21:29.374] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-06-08 18:21:30.390] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:21:30.467] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-06-08 18:21:30.513] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-06-08 18:21:34.436] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-06-08 18:21:34.479] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-06-08 18:21:37.069] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-06-08 18:21:37.241] [INFO] [main] [] - Finished Spring Data repository scanning in 141 ms. Found 5 JPA repository interfaces.
+[2026-06-08 18:21:39.244] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-06-08 18:21:39.464] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-06-08 18:21:39.562] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-06-08 18:21:39.843] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-06-08 18:21:39.908] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-06-08 18:21:40.554] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-06-08 18:21:40.560] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-06-08 18:21:40.623] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-06-08 18:21:40.687] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-06-08 18:21:43.779] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-06-08 18:21:44.025] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:21:45.286] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-06-08 18:21:48.920] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-06-08 18:21:51.305] [WARN] [main] [] - The cache 'nfseLayouts' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+[2026-06-08 18:21:51.637] [INFO] [main] [] - Exposing 1 endpoint beneath base path '/actuator'
+[2026-06-08 18:21:56.046] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-06-08 18:21:56.057] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-06-08 18:21:56.072] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.

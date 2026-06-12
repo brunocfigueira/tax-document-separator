@@ -1,0 +1,37 @@
+[2026-05-27 12:32:57.252] [INFO] [main] [] - Initializing Spring TestDispatcherServlet ''
+[2026-05-27 12:32:57.258] [INFO] [main] [] - Initializing Servlet ''
+[2026-05-27 12:32:57.259] [INFO] [main] [] - Completed initialization in 1 ms
+[2026-05-27 12:32:58.808] [WARN] [main] [] - Encoding não identificado como UTF-8/UTF-16. Aplicando fallback ISO-8859-1.
+[2026-05-27 12:32:59.667] [ERROR] [pool-4-thread-1] [] - [NFSE-INFERENCE] Erro ao processar fileKey=P1/files/unknown/bad.xml: S3 read failed
+[2026-05-27 12:32:59.680] [WARN] [main] [] - [NFSE-INFERENCE] Configuração desabilitada ou não encontrada
+[2026-05-27 12:32:59.717] [WARN] [main] [] - [NFSE-INFERENCE] prefix=P1 timeout após 30 min
+[2026-05-27 12:33:00.297] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=TEST002/files/file.xml (tentativa 1/3). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-05-27 12:33:00.352] [WARN] [main] [] - S3 getObjectAsBytes falhou para key=P1/files/a.xml (tentativa 1/2). Nova tentativa em 1000 ms. Erro: Read timed out
+[2026-05-27 12:33:00.403] [WARN] [main] [] - S3 putObject falhou para key=TEST002/files/xml/nfse/file.xml (tentativa 1/2). Nova tentativa em 1 ms. Erro: Read timed out
+[2026-05-27 12:33:02.430] [INFO] [main] [] - Could not detect default configuration classes for test class [com.bmad.separator.NfseInferenceIntegrationTest]: NfseInferenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[2026-05-27 12:33:02.459] [INFO] [main] [] - Found @SpringBootConfiguration com.bmad.separator.SeparatorApplication for test class com.bmad.separator.NfseInferenceIntegrationTest
+[2026-05-27 12:33:03.445] [INFO] [main] [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-27 12:33:03.516] [INFO] [main] [] - Finished Spring Data repository scanning in 59 ms. Found 5 JPA repository interfaces.
+[2026-05-27 12:33:03.958] [INFO] [main] [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-05-27 12:33:04.071] [INFO] [main] [] - HHH000412: Hibernate ORM core version 6.6.8.Final
+[2026-05-27 12:33:04.133] [INFO] [main] [] - HHH000026: Second-level cache disabled
+[2026-05-27 12:33:04.397] [INFO] [main] [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-27 12:33:04.447] [INFO] [main] [] - HikariPool-1 - Starting...
+[2026-05-27 12:33:04.926] [INFO] [main] [] - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+[2026-05-27 12:33:04.929] [INFO] [main] [] - HikariPool-1 - Start completed.
+[2026-05-27 12:33:04.979] [WARN] [main] [] - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-27 12:33:05.020] [INFO] [main] [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-27 12:33:06.552] [INFO] [main] [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-27 12:33:06.657] [INFO] [main] [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-27 12:33:07.165] [INFO] [main] [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-05-27 12:33:08.314] [WARN] [main] [] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-27 12:33:10.566] [INFO] [SpringApplicationShutdownHook] [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-27 12:33:10.575] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown initiated...
+[2026-05-27 12:33:10.578] [INFO] [SpringApplicationShutdownHook] [] - HikariPool-1 - Shutdown completed.

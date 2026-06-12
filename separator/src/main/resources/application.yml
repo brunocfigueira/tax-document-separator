@@ -1,0 +1,107 @@
+spring:
+  application:
+    name: separator
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/separator}
+    username: ${SPRING_DATASOURCE_USERNAME:separator}
+    password: ${SPRING_DATASOURCE_PASSWORD:separator}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: ${SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE:30}
+      minimum-idle: ${SPRING_DATASOURCE_HIKARI_MINIMUM_IDLE:10}
+      connection-timeout: ${SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT:30000}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  threads:
+    virtual:
+      enabled: true
+  cache:
+    type: caffeine
+
+  cloud:
+    aws:
+      region:
+        static: ${APP_AWS_REGION:us-east-1}
+      credentials:
+        access-key: ${APP_AWS_ACCESS_KEY:test}
+        secret-key: ${APP_AWS_SECRET_KEY:test}
+      sqs:
+        endpoint: ${APP_AWS_ENDPOINT:http://localhost:4566}
+
+app:
+  aws:
+    endpoint: ${APP_AWS_ENDPOINT:http://localhost:4566}
+    region: ${APP_AWS_REGION:us-east-1}
+    access-key: ${APP_AWS_ACCESS_KEY:test}
+    secret-key: ${APP_AWS_SECRET_KEY:test}
+    http:
+      max-connections: ${APP_AWS_HTTP_MAX_CONNECTIONS:200}
+      connection-timeout-ms: ${APP_AWS_HTTP_CONNECTION_TIMEOUT_MS:5000}
+      socket-timeout-ms: ${APP_AWS_HTTP_SOCKET_TIMEOUT_MS:30000}
+      connection-acquisition-timeout-ms: ${APP_AWS_HTTP_CONNECTION_ACQUISITION_TIMEOUT_MS:30000}
+  s3:
+    bucket: ${APP_S3_BUCKET:xml-bucket}
+    list:
+      page-size: ${APP_S3_LIST_PAGE_SIZE:1000}
+    retry:
+      max-attempts: ${APP_S3_RETRY_MAX_ATTEMPTS:5}
+      backoff-ms: ${APP_S3_RETRY_BACKOFF_MS:750}
+  sqs:
+    queue-name: ${APP_SQS_QUEUE_NAME:xml-separator-queue}
+    listener:
+      max-concurrent-messages: ${APP_SQS_LISTENER_MAX_CONCURRENT_MESSAGES:8}
+      max-messages-per-poll: ${APP_SQS_LISTENER_MAX_MESSAGES_PER_POLL:8}
+      poll-timeout-seconds: ${APP_SQS_LISTENER_POLL_TIMEOUT_SECONDS:20}
+  processing:
+    max-concurrency: ${APP_PROCESSING_MAX_CONCURRENCY:32}
+    per-prefix-concurrency: ${APP_PROCESSING_PER_PREFIX_CONCURRENCY:8}
+    min-workers: ${APP_PROCESSING_MIN_WORKERS:2}
+    max-workers: ${APP_PROCESSING_MAX_WORKERS:8}
+    files-per-worker: ${APP_PROCESSING_FILES_PER_WORKER:2000}
+    adjust-interval-ms: ${APP_PROCESSING_ADJUST_INTERVAL_MS:5000}
+    latency-target-ms: ${APP_PROCESSING_LATENCY_TARGET_MS:250}
+    metrics-log-every: ${APP_PROCESSING_METRICS_LOG_EVERY:1000}
+    dynamic:
+      enabled: ${APP_PROCESSING_DYNAMIC_ENABLED:true}
+      low-threshold: ${APP_PROCESSING_DYNAMIC_LOW_THRESHOLD:10000}
+      medium-threshold: ${APP_PROCESSING_DYNAMIC_MEDIUM_THRESHOLD:50000}
+      low:
+        max-workers: ${APP_PROCESSING_DYNAMIC_LOW_MAX_WORKERS:4}
+        files-per-worker: ${APP_PROCESSING_DYNAMIC_LOW_FILES_PER_WORKER:3000}
+      medium:
+        max-workers: ${APP_PROCESSING_DYNAMIC_MEDIUM_MAX_WORKERS:8}
+        files-per-worker: ${APP_PROCESSING_DYNAMIC_MEDIUM_FILES_PER_WORKER:2000}
+      high:
+        max-workers: ${APP_PROCESSING_DYNAMIC_HIGH_MAX_WORKERS:8}
+        files-per-worker: ${APP_PROCESSING_DYNAMIC_HIGH_FILES_PER_WORKER:1000}
+
+  inference:
+    confidence-threshold: ${APP_INFERENCE_CONFIDENCE_THRESHOLD:0.70}
+    page-size: ${APP_INFERENCE_PAGE_SIZE:500}
+    stuck-timeout-minutes: ${APP_INFERENCE_STUCK_TIMEOUT_MINUTES:30}
+    scheduler-delay-ms: ${APP_INFERENCE_SCHEDULER_DELAY_MS:60000}
+    max-concurrency: ${APP_INFERENCE_MAX_CONCURRENCY:32}
+    cache:
+      ttl-minutes: ${APP_INFERENCE_CACHE_TTL_MINUTES:5}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    root: INFO

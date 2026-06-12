@@ -1,0 +1,100 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: separator-app
+    depends_on:
+      localstack:
+        condition: service_healthy
+      postgres:
+        condition: service_started
+    environment:
+      APP_AWS_ENDPOINT: http://localstack:4566
+      APP_AWS_REGION: us-east-1
+      APP_AWS_ACCESS_KEY: test
+      APP_AWS_SECRET_KEY: test
+      APP_S3_BUCKET: xml-bucket
+      APP_SQS_QUEUE_NAME: xml-separator-queue
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/separator
+      SPRING_DATASOURCE_USERNAME: separator
+      SPRING_DATASOURCE_PASSWORD: separator
+    ports:
+      - "8282:8080"
+    networks:
+      - separator-net
+
+  localstack:
+    build:
+      context: .
+      dockerfile: docker/localstack/Dockerfile
+    container_name: separator-localstack
+    environment:
+      - SERVICES=s3,sqs
+      - AWS_DEFAULT_REGION=us-east-1
+      - DEBUG=0
+      - PERSISTENCE=1
+      - APP_S3_BUCKET=xml-bucket
+      - APP_SQS_DLQ_NAME=xml-separator-dlq
+      - APP_SQS_QUEUE_NAME=xml-separator-queue
+      - APP_AWS_REGION=us-east-1
+      - DISABLE_CORS_CHECKS=1
+      - EXTRA_CORS_ALLOWED_ORIGINS=*
+      - EXTRA_CORS_ALLOWED_HEADERS=*
+      - EXTRA_CORS_ALLOWED_METHODS=GET,POST,PUT,DELETE,HEAD,OPTIONS
+      - LOCALSTACK_ACKNOWLEDGE_ACCOUNT_REQUIREMENT=1
+    ports:
+      - "4566:4566"
+      - "4510-4559:4510-4559"
+    volumes:
+      - "localstack-data:/var/lib/localstack"
+    healthcheck:
+      test: ["CMD", "bash", "-c", "awslocal sqs list-queues >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    networks:
+      - separator-net
+
+  postgres:
+    image: postgres:16
+    container_name: separator-postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - "postgres-data:/var/lib/postgresql/data"
+    environment:
+      - POSTGRES_DB=separator
+      - POSTGRES_USER=separator
+      - POSTGRES_PASSWORD=separator
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U separator -d separator"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - separator-net
+
+  localstack-web:
+    image: dantasrafael/localstack-web:latest
+    container_name: separator-localstack-web
+    depends_on:
+      localstack:
+        condition: service_healthy
+    environment:
+      - LOCALSTACK_ENDPOINT=http://localstack:4566
+      - AWS_DEFAULT_REGION=us-east-1
+      - AWS_ACCESS_KEY_ID=test
+      - AWS_SECRET_ACCESS_KEY=test
+    ports:
+      - "9000:80"
+    networks:
+      - separator-net
+
+volumes:
+  localstack-data:
+  postgres-data:
+
+networks:
+  separator-net:
+    driver: bridge

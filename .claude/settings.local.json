@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_context-mode_context-mode__ctx_batch_execute",
+      "mcp__plugin_context-mode_context-mode__ctx_execute_file",
+      "PowerShell(Get-ChildItem C:\\\\sk-java\\\\AS\\\\xml-testes\\\\SCRIPTS_POC\\\\xml-separator\\\\bmad\\\\src\\\\bmm-skills -Recurse -Filter \"SKILL.md\" | ForEach-Object { $_.DirectoryName.Split\\('\\\\'\\)[-1] })",
+      "PowerShell(Get-ChildItem C:\\\\sk-java\\\\AS\\\\xml-testes\\\\SCRIPTS_POC\\\\xml-separator\\\\bmad\\\\src\\\\core-skills -Recurse -Filter \"SKILL.md\" | ForEach-Object { $_.DirectoryName.Split\\('\\\\'\\)[-1] })",
+      "PowerShell(Get-ChildItem C:\\\\sk-java\\\\AS\\\\xml-testes\\\\SCRIPTS_POC\\\\xml-separator\\\\_bmad -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object Name, FullName)",
+      "PowerShell(Get-ChildItem C:\\\\sk-java\\\\AS\\\\xml-testes\\\\SCRIPTS_POC\\\\xml-separator\\\\_bmad-output -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "mcp__plugin_context-mode_context-mode__ctx_search",
+      "mcp__plugin_context-mode_context-mode__ctx_execute",
+      "Bash(find \"C:\\\\\\\\sk-java\\\\\\\\AS\\\\\\\\xml-testes\\\\\\\\SCRIPTS_POC\\\\\\\\xml-separator\\\\\\\\_bmad-output\" -type f)",
+      "Bash(find \"C:\\\\\\\\sk-java\\\\\\\\AS\\\\\\\\xml-testes\\\\\\\\SCRIPTS_POC\\\\\\\\xml-separator\\\\\\\\_bmad\" -type f)",
+      "Bash(find *)",
+      "mcp__plugin_context-mode_context-mode__ctx_index",
+      "PowerShell(mise *)",
+      "Bash(mise exec *)",
+      "Bash(python3 _bmad/scripts/resolve_config.py --project-root . --key agents)",
+      "Bash(go mod *)",
+      "Bash(go test *)",
+      "Bash(go get *)",
+      "Bash(go build *)",
+      "Bash(go version *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\sk-java\\\\AS\\\\xml-testes\\\\SCRIPTS_POC\\\\xml-separator\\\\separator\\\\src\\\\main\\\\java\" -Recurse -Filter \"*.java\")",
+      "Bash(Select-Object FullName)"
+    ]
+  }
+}
